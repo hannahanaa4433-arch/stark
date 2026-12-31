@@ -1,0 +1,4 @@
+ASSET NOTES
+- Soldier.glb was supplied by the user and copied unchanged to www/assets/soldier.glb.
+- Gun pack and building pack were supplied by the user. Their preview/selected texture reference files are copied under www/assets/building-source and www/assets/gun-pack-preview.jpg.
+- The supplied packs primarily contain FBX/OBJ/Blend source models. They are not automatically rigged or imported into this starter's Three.js scene yet.

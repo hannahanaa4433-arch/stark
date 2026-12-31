@@ -1,0 +1,6 @@
+{
+  "appId": "com.projectstrike.mobile",
+  "appName": "PROJECT STRIKE",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
